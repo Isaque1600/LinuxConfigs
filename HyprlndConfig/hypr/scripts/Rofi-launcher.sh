@@ -1,4 +1,4 @@
 ## Run
 rofi \
-    -show drun \
-    -theme $HOME/.config/rofi/Rofi.rasi  
+    -show drun
+    #-theme $HOME/.config/rofi/Rofi.rasi  

@@ -26,7 +26,8 @@ window#waybar {
 #backlight,
 #network,
 #custom-right,
-#custom-left {
+#custom-left,
+#custom-divisor{
    color: @main-color;
    background: rgba(36, 41, 50, 0.9);
    margin: 4px 0px 4px 0px;
@@ -122,7 +123,7 @@ tooltip {
 
 #network {
    padding-left: 0px;
-   padding-right: 19px;
+   padding-right: 0px;
 }
 
 #clock {
@@ -141,4 +142,8 @@ tooltip {
     margin-left: 9px;
     padding-left: 3px;
     border-radius: 22px 0px 0px 22px;
+}
+
+#custom-divisor {
+    padding: 0px 3px;
 }
